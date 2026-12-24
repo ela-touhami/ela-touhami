@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ela Touhami
 
-<!--
-**ela-touhami/ela-touhami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Information Systems Development Student | Full-Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Ela Touhami, an Information Systems Development (DSI) student passionate about software engineering and web and mobile application development.
+
+I enjoy creating useful applications, solving technical challenges, and learning new technologies.
+
+## 👩‍💻 About Me
+
+- 🎓 Information Systems Development student.
+- 💻 Interested in Full-Stack Development.
+- 🌱 Always learning and exploring new technologies.
+- 🚀 Working on web and mobile development projects.
+- 🎯 Looking for a Final Year Internship (PFE).
+- 🤝 Open to collaboration and new opportunities.
